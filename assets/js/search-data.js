@@ -72,6 +72,13 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/HLPW6/faq";
               },
+            },{id: "dropdown-results-dashboard",
+              title: "Results Dashboard",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/results_dashboard/";
+              },
             },{id: "dropdown-hlpw5",
               title: "HLPW5",
               description: "",
