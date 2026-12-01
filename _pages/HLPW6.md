@@ -23,4 +23,6 @@ children:
     permalink: /HLPW6/grids
   - title: FAQs
     permalink: /HLPW6/faq
+  - title: Results Dashboard
+    permalink: /results_dashboard/
 ---
