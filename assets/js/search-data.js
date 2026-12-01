@@ -168,6 +168,9 @@ ninja.data = [{
           section: "News",},{id: "news-hlpw6-test-case-3-details-are-posted-on-the-hlpw6-cases-page",
           title: 'HLPW6 Test Case 3 details are posted on the HLPW6 Cases page!',
           description: "",
+          section: "News",},{id: "news-results-dashboard-is-now-live-find-it-under-the-hlpw6-heading-or-here-any-feedback-or-feature-requests-should-be-directed-to-adam-m-clark-boeing-com",
+          title: 'Results dashboard is now live! Find it under the HLPW6 heading, or here....',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
