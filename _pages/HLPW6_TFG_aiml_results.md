@@ -5,13 +5,14 @@ title: HiLiftAeroML TC4 Results
 nav: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/tc4-results/results.css' | relative_url }}">
+# HiLiftAeroML results
+
+HLPW6 Test Case 4 · [Submission guidelines]({{ '/HLPW6/TFG_AIML/' | relative_url }})
+
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
 <script src="{{ '/assets/tc4-results/results.js' | relative_url }}" defer></script>
 
 <section class="tc4-results" data-tc4-results="{{ '/assets/tc4-results/results.json' | relative_url }}">
-  <h1>HiLiftAeroML results</h1>
-  <p>HLPW6 Test Case 4 · <a href="{{ '/HLPW6/TFG_AIML/' | relative_url }}">Submission guidelines</a></p>
   <p data-status role="status">Loading results…</p>
   <div data-results hidden>
     <div class="tc4-controls">
