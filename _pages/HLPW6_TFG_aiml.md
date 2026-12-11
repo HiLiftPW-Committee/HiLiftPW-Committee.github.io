@@ -9,7 +9,7 @@ nav: false
 
 Test Case 4 uses [HiLiftAeroML](https://huggingface.co/datasets/nvidia/HiLiftAeroML) to compare surrogate predictions on the NASA Common Research Model high-lift configuration.
 
-- [TC4 evaluator and pilot guide](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/tree/tc4-corvid-pilot)
+- [TC4 evaluator and pilot guide](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/tc4-pilot/docs/PARTICIPANT_GUIDE.md)
 - [TC4 results dashboard]({{ '/HLPW6/TFG_AIML/results/' | relative_url }})
 
 ## Submission tracks
