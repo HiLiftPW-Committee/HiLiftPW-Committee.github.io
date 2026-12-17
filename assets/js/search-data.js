@@ -171,6 +171,9 @@ ninja.data = [{
           section: "News",},{id: "news-results-dashboard-is-now-live-find-it-under-the-hlpw6-heading-or-here-any-feedback-or-feature-requests-should-be-directed-to-adam-m-clark-boeing-com",
           title: 'Results dashboard is now live! Find it under the HLPW6 heading, or here....',
           description: "",
+          section: "News",},{id: "news-test-case-3-updated-to-include-a-free-air-variation-this-is-mostly-intended-for-the-high-order-tfg-but-it-s-accessible-should-anyone-else-be-curious-to-directly-compare-this-geometry-to-test-case-1-it-can-be-found-on-the-hlpw6-cases-page",
+          title: 'Test Case 3 updated to include a free-air variation. This is mostly intended...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
