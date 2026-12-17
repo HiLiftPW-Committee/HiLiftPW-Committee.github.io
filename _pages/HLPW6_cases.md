@@ -53,7 +53,7 @@ Test Case 3 builds on TC1, and represents the CRM-HLS geometry as tested in the 
      alt="CRM-HL Configuration Buildup"
      style="width: 800px; max-width: 100%; height: auto;">
      
-[Test Case Description Document](https://aiaa-hlpw.org/assets/HLPW6/tc3/HLPW6_Test_Case_3_v1.0.pdf)
+[Test Case Description Document](https://aiaa-hlpw.org/assets/HLPW6/tc3/HLPW6_Test_Case_3_v1.1.pdf)
 
 Test Case 3 Geometry, alpha 10deg [stp](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_a10.stp)  [igs](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_a10.igs)
 
@@ -68,6 +68,8 @@ Test Case 3 Geometry, alpha 30deg [stp](https://aiaa-hlpw.org/assets/HLPW6/tc3/C
 Test Case 3 Geometry, alpha 32deg [stp](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_a32.stp)  [igs](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_a32.igs)
 
 Test Case 3 Geometry, alpha 35deg [stp](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_a35.stp)  [igs](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_a35.igs)
+
+Test Case 3 Geometry, Free-Air (optional) [stp](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_FA.stp)  [igs](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_FA.igs)
 
 # References
 1.	Lacy and Clark, “Definition of Initial Landing and Takeoff Reference Configurations for the High Lift Common Research Model (CRM-HL)”, AIAA-2020-2771, AIAA Aviation 2020 Forum, Virtual Event, June 2020.
