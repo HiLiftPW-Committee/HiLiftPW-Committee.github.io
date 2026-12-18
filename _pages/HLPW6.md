@@ -16,7 +16,7 @@ children:
   - title: -- High-Order
     permalink: /HLPW6/TFG_HO
   - title: -- AI/ML
-    permalink: /HLPW6/TFG_AIML
+    permalink: /HLPW6/TFG_AIML/
   - title: Test Cases
     permalink: /HLPW6/cases
   - title: Grids
@@ -25,4 +25,6 @@ children:
     permalink: /HLPW6/faq
   - title: Results Dashboard
     permalink: /results_dashboard/
+  - title: AI/ML TC4 Results
+    permalink: /HLPW6/TFG_AIML/results/
 ---
