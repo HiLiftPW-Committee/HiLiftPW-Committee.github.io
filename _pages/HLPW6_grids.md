@@ -40,7 +40,7 @@ nav: false
 ---
 
 ## Grid Families for Test Case 3
-H.1.TC3.01 Cadence's HRLES grid family generated with ANSA (Comparable to H.1.TC1.02 Level C)
+[H.1.TC3.01](https://aiaa-hlpw.org/HLPW6/grids_H1TC3_01) Cadence's HRLES grid family generated with ANSA (Comparable to H.1.TC1.02 Level C)
 
 #### HRLES
 
