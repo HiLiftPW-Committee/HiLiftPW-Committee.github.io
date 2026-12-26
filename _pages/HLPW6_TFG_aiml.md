@@ -1,28 +1,33 @@
 ---
 layout: default
-permalink: /HLPW6/TFG_AIML/
+permalink: /HLPW6/TFG_AIML
 title: HLPW6 Artificial Intelligence & Machine Learning TFG
 nav: false
 ---
 
 # HLPW6 AI/ML Technical Focus Group
 
-Test Case 4 uses [HiLiftAeroML](https://huggingface.co/datasets/nvidia/HiLiftAeroML) to compare surrogate predictions on the NASA Common Research Model high-lift configuration.
+## Test Case 4 – HiLiftAeroML
 
-- [TC4 evaluator and pilot guide](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/tc4-pilot/docs/PARTICIPANT_GUIDE.md)
-- [TC4 results dashboard]({{ '/HLPW6/TFG_AIML/results/' | relative_url }})
+**Submissions are open for the HLPW6 mini-workshop at AIAA SciTech on 13 January 2027.**
+Please send your results as soon as possible and **no later than 7 January 2027** so we can check the plots and prepare the comparisons.
 
-## Submission tracks
+[Download HiLiftAeroML](https://huggingface.co/datasets/nvidia/HiLiftAeroML) · [Follow the submission guide](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/main/docs/PARTICIPANT_QUICKSTART.md) · [Run the local dashboard](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/main/dashboard/README.md)
 
-| Track | Required native predictions | Maximum score |
-|---|---|---:|
-| Surface only | Surface pressure and wall shear | 60 / 100 |
-| Surface and volume | Surface pressure and wall shear, volume pressure and velocity | 100 / 100 |
+### What to predict
 
-Use the pinned case list for your declared split. Workshop comparisons group results by track and evaluation contract. The evaluator integrates forces and moments from the surface fields.
+We compare machine learning predictions with CFD results for the high-lift NASA Common Research Model (CRM-HL). Choose one of the [14 official splits](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/tree/main/contract/splits) that matches your training data. One model on one complete split is enough.
 
-## Pilot
+- **Surface only** – predict pressure and wall shear at every surface point.
+- **Surface and volume** – also predict pressure and velocity at every valid volume point.
 
-The pilot checks the participant workflow and the scoring release. Invited teams start with one real case and then run a complete 36-case single-angle split once the organisers provide the validated scoring support. The recommended common comparison for the workshop is the 360-case `full` split.
+For example, the 4° split (`single_aoa_4`) has 36 test cases. You can check one case first, then score the full test set. The [evaluator](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4) calculates forces, moments and profiles from your predictions.
 
-Send the evaluator ZIP and its SHA-256 sidecar to the workshop contact through the private link agreed for the pilot. The public dashboard displays approved results. Public workshop intake is closed during the pilot.
+### How to submit
+
+1. Follow the [TC4 quickstart](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/main/docs/PARTICIPANT_QUICKSTART.md) to declare your entry, reuse or download the native CFD files, and install the scoring support.
+2. Run inference with your model, export the predictions and score all test cases locally. Review the report, then [package the result and verify the ZIP and checksum](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/main/docs/SUBMISSION.md).
+3. Optionally, import `submission.zip` into the [local dashboard](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/main/dashboard/README.md) to check your scores and compare predicted profiles with CFD. Importing the ZIP keeps it on your computer.
+4. **Email only `submission.zip` and `submission.zip.sha256`** directly to Neil Ashton at [neil@neilashton.co.uk](mailto:neil@neilashton.co.uk). Keep your model checkpoint, full fields and HTML report local.
+
+The January deadline applies only to the SciTech mini-workshop. We will announce submission details for the full HLPW6 workshop at AIAA Aviation separately.
