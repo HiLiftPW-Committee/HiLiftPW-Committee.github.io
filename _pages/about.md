@@ -30,7 +30,7 @@ The AIAA CFD High-Lift Prediction Workshop is a collaborative effort organized b
 - January 13, 2027 in Orlando, FL
 - Hybrid option will be available, but in person attendance encouraged!
 - 1 - 3pm Eastern Time
-- **[AI/ML submissions are open for Test Case 4 (HiLiftAeroML)]({{ '/HLPW6/TFG_AIML' | relative_url }}).** Please send results as soon as possible and no later than **7 January 2027**.
+- **[AI/ML submissions are open for Test Case 4 (HiLiftAeroML)]({{ '/HLPW6/TFG_AIML' | relative_url }}).** Include the required training and inference compute report. Please send results as soon as possible and no later than **7 January 2027**.
 
 #### High-Lift Prediction Workshop 6 at [AIAA Aviation Forum 2027](https://aviation.aiaa.org/)
 - June 2027, in San Diego, CA

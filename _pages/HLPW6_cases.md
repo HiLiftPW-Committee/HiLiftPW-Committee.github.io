@@ -75,7 +75,7 @@ Test Case 3 Geometry, Free-Air (optional) [stp](https://aiaa-hlpw.org/assets/HLP
 
 # Test Case 4 – AI/ML (HiLiftAeroML)
 
-Test Case 4 compares machine learning predictions with reference CFD data for the high-lift NASA Common Research Model (CRM-HL). Use the [HiLiftAeroML dataset](https://huggingface.co/datasets/nvidia/HiLiftAeroML) to predict surface pressure and wall shear. You can also include volume pressure and velocity. Score the complete test set for one official split.
+Test Case 4 compares machine learning predictions with reference CFD data for the high-lift NASA Common Research Model (CRM-HL). Use the [HiLiftAeroML dataset](https://huggingface.co/datasets/nvidia/HiLiftAeroML) to predict surface pressure and wall shear. You can also include volume pressure and velocity. Score the complete test set for one official split. Both prediction scopes require a [training and inference compute report](https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC4/blob/main/docs/COMPUTE.md). Compute is reported separately from accuracy.
 
 **Submissions are open for the AIAA SciTech mini-workshop on 13 January 2027.** Please send results as soon as possible and no later than **7 January 2027**.
 
