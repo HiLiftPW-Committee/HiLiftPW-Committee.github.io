@@ -41,7 +41,7 @@ The High-Order TFG focuses exclusively on solvers 3rd order accurate, or higher.
 ---
 
 ## [Artificial Intelligence & Machine Learning](https://aiaa-hlpw.org/HLPW6/TFG_AIML)
-The AI/ML TFG is new for HLPW-6. The scope is still under development, but preliminary emphasis will be on developing surrogate models to cover a large CRM-HL dataset.
+The AI/ML group compares surrogate model predictions with CFD data for the high-lift Common Research Model. See [Test Case 4 (HiLiftAeroML)]({{ '/HLPW6/TFG_AIML' | relative_url }}) for the submission instructions.
 
 ### Leader:
-* <a href="mailto:nashton@nvidia.com">Neil Ashton (NVIDIA)</a>
+* <a href="mailto:neil@neilashton.co.uk">Neil Ashton</a>

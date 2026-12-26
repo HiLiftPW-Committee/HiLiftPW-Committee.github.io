@@ -71,6 +71,18 @@ Test Case 3 Geometry, alpha 35deg [stp](https://aiaa-hlpw.org/assets/HLPW6/tc3/C
 
 Test Case 3 Geometry, Free-Air (optional) [stp](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_FA.stp)  [igs](https://aiaa-hlpw.org/assets/HLPW6/tc3/CRM_HLS_TC3_FA.igs)
 
+---
+
+# Test Case 4 – AI/ML (HiLiftAeroML)
+
+Test Case 4 compares machine learning predictions with reference CFD data for the high-lift NASA Common Research Model (CRM-HL). Use the [HiLiftAeroML dataset](https://huggingface.co/datasets/nvidia/HiLiftAeroML) to predict surface pressure and wall shear. You can also include volume pressure and velocity. Score the complete test set for one official split.
+
+**Submissions are open for the AIAA SciTech mini-workshop on 13 January 2027.** Please send results as soon as possible and no later than **7 January 2027**.
+
+[See the AI/ML submission instructions and local dashboard]({{ '/HLPW6/TFG_AIML' | relative_url }})
+
+---
+
 # References
 1.	Lacy and Clark, “Definition of Initial Landing and Takeoff Reference Configurations for the High Lift Common Research Model (CRM-HL)”, AIAA-2020-2771, AIAA Aviation 2020 Forum, Virtual Event, June 2020.
 2.	Mouton, S., Charpentier, G., and Lorenski, A., “Test Summary of the Full-Span High-Lift Common Research Model at the ONERA F1 Pressurized Low-Speed Wind Tunnel,” AIAA-2023-0823, AIAA SciTech Forum, January 2023.
